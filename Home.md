@@ -4,6 +4,6 @@ Unplatform v2 is the second iteration of a simple, standalone LMS-like platform,
 # Content
 1. [Repository structure](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Repository-structure).
 2. [Developing / testing locally](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Developing-and--testing-locally).
-3. Bundling and what is included.
+3. [Bundling and what is included](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Bundling-unplatform).
 4. Updating qbank bundle.
 5. Field installation and data files.
