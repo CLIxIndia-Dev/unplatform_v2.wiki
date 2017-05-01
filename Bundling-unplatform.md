@@ -55,7 +55,7 @@ cd scripts\build_scripts
 build_script_win32_ssl.sh
 ```
 
-After the bundling is done (~10 minutes for a first-time build), the final `zip` file appears in `bundle/unplatform_vX.X.X_win32_ssl.zip`.
+After the bundling is done (~10 minutes for a first-time build), the final `zip` file appears in `bundle\unplatform_vX.X.X_win32_ssl.zip`.
 
 Note that the for transfer size reasons, ideally you have no ePubs in your `modules/` directory when running the build script, otherwise they will get included in the `zip` file and potentially create a 1GB+ file.
 
