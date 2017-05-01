@@ -63,6 +63,3 @@ Note that the for transfer size reasons, ideally you have no ePubs in your `modu
 Because the build scripts automatically fetch the latest `qbank` bundle from [this github repo](https://github.com/CLIxIndia-Dev/qbank-lite-bundles), in order to update the `qbank` version included with `unplatform`, you need to bundle `qbank` separately and push the bundle to that repository.
 
 Follow the instructions [here](https://github.com/CLIxIndia-Dev/qbank-lite/wiki/Bundling-qbank) to do that.
-
-# Versioning
-We try to follow [semver](https://semver.org/) when updating `unplatform`. Please make sure you update the `version` value in [package.json](https://github.com/CLIxIndia-Dev/unplatform_v2/blob/57e17f31868095ce1519d6e0ac1a34891b28c7f8/package.json#L3), as well as make a tag and update [CHANGENOTES.md](https://github.com/CLIxIndia-Dev/unplatform_v2/blob/57e17f31868095ce1519d6e0ac1a34891b28c7f8/CHANGENOTES.md) when releasing a new version.
