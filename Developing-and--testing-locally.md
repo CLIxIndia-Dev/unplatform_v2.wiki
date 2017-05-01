@@ -47,3 +47,6 @@ pytest -x
 
 # Client-side code
 Unfortunately we have no client-side tests, currently, and things need to be manually tested.
+
+# Versioning
+We try to follow [semver](https://semver.org/) when updating `unplatform`. Please make sure you update the `version` value in [package.json](https://github.com/CLIxIndia-Dev/unplatform_v2/blob/57e17f31868095ce1519d6e0ac1a34891b28c7f8/package.json#L3), as well as make a tag and update [CHANGENOTES.md](https://github.com/CLIxIndia-Dev/unplatform_v2/blob/57e17f31868095ce1519d6e0ac1a34891b28c7f8/CHANGENOTES.md) when releasing a new version.
