@@ -89,6 +89,6 @@ Click the word `link` to see the school configuration page. If you need to retur
 
 ![School configuration page](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/unplatform_v2/imgs/school_configuration.png)
 
-Fill out the relevant information, pick the language (this `unplatform` installation will use that language for all the menus and buttons), and then click the `Save` button. You can then manually return to `https://localhost:8888` and should now see the familiar `unplatform` navigation page.
+Fill out the relevant information, pick the locale (this `unplatform` installation will use that locale language for all the menus and buttons), and then click the `Save` button. You can then manually return to `https://localhost:8888` and should now see the familiar `unplatform` navigation page.
 
 ![Unplatform user survey screen](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/unplatform_v2/imgs/start_page.png)
