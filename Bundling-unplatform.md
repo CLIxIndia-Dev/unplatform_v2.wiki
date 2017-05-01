@@ -15,7 +15,7 @@ The build scripts fetch and build all of the tools and sub-packages that are req
 The build scripts assume that certain software is installed on your build system. Many of these packages come pre-installed on OS X and Linux, but may not be. Some packages are Windows-specific and can be ignored for other platforms. Because the main target platform is Windows, this section will assume you are setting up a Windows build system.
 
 ## Required software
-- 32bit Windows VM.
+- 32bit Windows VM or machine.
 - [OpenSSL for Windows](https://slproweb.com/download/Win32OpenSSL-1_1_0b.exe).
   - You might have to add this to your path...to test that, in command prompt if you can type `openssl` then it works properly.
 - [Visual Studio C++ Compiler for Python 2.7](https://www.microsoft.com/en-us/download/details.aspx?id=44266).
