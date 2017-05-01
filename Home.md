@@ -1,5 +1,5 @@
 # Introduction
-Unplatform v2 is the second iteration of a simple, standalone LMS-like platform, that uses ePubs as the content source. Assessments are supported by [qbank](https://github.com/CLIxIndia-Dev/qbank-lite), which is included in the `unplatform` build process.
+Unplatform v2 is the second iteration of a simple, standalone LMS-like platform, that uses ePubs as the content source. It was developed to support the [CLIx](https://clix.tiss.eud) project in India. Assessments are managed by [qbank](https://github.com/CLIxIndia-Dev/qbank-lite) and rendered / authored by [open_assessments](https://github.com/atomicjolt/open_assessment), both of which are automatically fetched as part of the `unplatform` build process.
 
 # Content
 1. Repository structure.
