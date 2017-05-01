@@ -76,3 +76,19 @@ webapps/
 qbank-lite-*.exe
 unplatform_win_32_ssl.exe
 ```
+
+# Installation in the field
+On the target system, you can unbundle the `zip` file anywhere where the user has appropriate permissions...for our testing, we typically use the desktop. As a comparison, the CLIx installer uses `My Documents`. Once you unzip the package, you can click on `unplatform_win32_ssl.bat` to start up all the required processes. Chrome should automatically open to the initial `unplatform` page, `https://localhost:8888`.
+
+# Configuration
+On a brand new installation, you should see the following page when Chrome opens.
+
+![Page with error message that school is not configured](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/unplatform_v2/imgs/unconfigured_school.png)
+
+Click the word `link` to see the school configuration page. If you need to return to this page in the future, you can also manually navigate to `https://localhost:8888/school`.
+
+![School configuration page](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/unplatform_v2/imgs/school_configuration.png)
+
+Fill out the relevant information, pick the language (this `unplatform` installation will use that language for all the menus and buttons), and then click the `Save` button. You can then manually return to `https://localhost:8888` and should now see the familiar `unplatform` navigation page.
+
+![Unplatform user survey screen](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/unplatform_v2/imgs/start_page.png)
