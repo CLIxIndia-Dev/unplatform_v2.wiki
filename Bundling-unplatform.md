@@ -1,5 +1,5 @@
 # Bundling scripts
-The build scripts fetch and build all of the tools and sub-packages that are required for `unplatform` to work. This includes:
+The build script fetches and builds all of the tools and sub-packages that are required for `unplatform` to work. This includes:
 
 1. [qbank](https://github.com/CLIxIndia-Dev/qbank-lite).
 2. [Content player](https://github.com/CLIxIndia-Dev/content_player).
@@ -11,7 +11,13 @@ The build scripts fetch and build all of the tools and sub-packages that are req
 8. [Turtle blocks](https://github.com/CLIxIndia-Dev/turtle-blocks).
 9. [Audio record tool](https://github.com/CLIxIndia-Dev/audio-record-tool).
 
-# Installing dependencies
+Before you build, you need to do the following:
+
+1. Install the build platform dependencies
+2. Set up GitHub SSH keys
+3. Install unplatform dependencies
+
+# Installing build platform dependencies
 The build scripts assume that certain software is installed on your build system. Many of these packages come pre-installed on OS X and Linux, but may not be. Some packages are Windows-specific and can be ignored for other platforms. Because the main target platform is Windows, this section will assume you are setting up a Windows build system.
 
 ## Required software
@@ -39,25 +45,28 @@ Make sure that you `apt-get` install the following packages:
 - libxml2-dev
 - libffi-dev
 
-## Installing dependencies
-Once you have the above software installed, you need to install the python dependencies (preferably into a virtual environment):
+# Making sure you have GitHub set up locally
+Since the tool repositories are currently private, you will need to have SSH keys set up on your GitHub account, on the build platform. Please follow the instructions [here](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/) on how to do that.
+
+# Installing unplatform dependencies
+Once you have the above software installed, you need to install the python dependencies (preferably into a virtual environment or Docker container) using the command prompt or git bash:
 
 ```
 pip install -r requirements.txt
 ```
 
 # Running the build script
-You need to bundle on the target deployment platform. For example, to get a Windows bundle, you run `build_script_win32_ssl.sh` on Windows. After cloning / updating the repository:
+**NOTE:** for transfer size reasons, ideally you have no ePubs in your `modules/` directory when running the build script, otherwise they will get included in the `zip` file and potentially create a 1GB+ file.
+
+You need to bundle on the target deployment platform. For example, to get a Windows bundle, you run `build_script_all_ssl.sh` on Windows. After cloning / updating the repository:
 
 ```
 git pull
 cd scripts\build_scripts
-build_script_win32_ssl.sh
+build_script_all_ssl.sh
 ```
 
 After the bundling is done (~10 minutes for a first-time build), the final `zip` file appears in `bundle\unplatform_vX.X.X_win32_ssl.zip`.
-
-Note that the for transfer size reasons, ideally you have no ePubs in your `modules/` directory when running the build script, otherwise they will get included in the `zip` file and potentially create a 1GB+ file.
 
 # Updating the qbank executable
 Because the build scripts automatically fetch the latest `qbank` bundle from [this github repo](https://github.com/CLIxIndia-Dev/qbank-lite-bundles), in order to update the `qbank` version included with `unplatform`, you need to bundle `qbank` separately and push the bundle to that repository.
