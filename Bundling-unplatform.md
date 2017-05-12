@@ -77,7 +77,19 @@ cd scripts\build_scripts
 build_script_all_ssl.sh
 ```
 
+If you set a password on your GitHub SSH private key file, then you will be prompted to enter that password for each of the tool repositories. Note that you only get one chance, and if you type in the wrong password, the script will fail silently -- it will continue building, but the final bundle will be missing that tool.
+
 After the bundling is done (~10 minutes for a first-time build), the final `zip` file appears in `bundle\unplatform_vX.X.X_win32_ssl.zip`.
+
+## node-sass errors
+Sometimes when building the OEA player, you'll run into an explicit `node-sass` error (seen on Windows), or you'll get the final player with no CSS files (seen on Ubuntu). In this case, the `node-sass` binary wasn't updated or installed correctly, so you'll need to rebuild it.
+
+```
+cd tool-repos/OpenAssessmentsClient/client
+npm rebuild node-sass
+```
+
+Then re-run the build script.
 
 # Updating the qbank executable
 Because the build scripts automatically fetch the latest `qbank` bundle from [this github repo](https://github.com/CLIxIndia-Dev/qbank-lite-bundles), in order to update the `qbank` version included with `unplatform`, you need to bundle `qbank` separately and push the bundle to that repository.
