@@ -1,4 +1,15 @@
-# Bundling scripts
+# Bundling script
+This script is located at `scripts/build_scripts`. There is one script for Windows / Linux / OS X, but it has to be run on the final target platform. i.e. to build for Windows, you run the script on a Windows machine.
+
+Before you build, you need to do the following:
+
+1. Install the build platform dependencies
+2. Set up GitHub SSH keys
+3. Install unplatform dependencies
+
+The instructions for these three steps are below.
+
+## Tools included in build
 The build script fetches and builds all of the tools and sub-packages that are required for `unplatform` to work. This includes:
 
 1. [qbank](https://github.com/CLIxIndia-Dev/qbank-lite).
@@ -10,12 +21,6 @@ The build script fetches and builds all of the tools and sub-packages that are r
 7. [Open story tool](https://github.com/CLIxIndia-Dev/open-story-tool).
 8. [Turtle blocks](https://github.com/CLIxIndia-Dev/turtle-blocks).
 9. [Audio record tool](https://github.com/CLIxIndia-Dev/audio-record-tool).
-
-Before you build, you need to do the following:
-
-1. Install the build platform dependencies
-2. Set up GitHub SSH keys
-3. Install unplatform dependencies
 
 # Installing build platform dependencies
 The build scripts assume that certain software is installed on your build system. Many of these packages come pre-installed on OS X and Linux, but may not be. Some packages are Windows-specific and can be ignored for other platforms. Because the main target platform is Windows, this section will assume you are setting up a Windows build system.
