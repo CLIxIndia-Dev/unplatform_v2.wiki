@@ -28,7 +28,13 @@ The build scripts assume that certain software is installed on your build system
 ## Required software
 - 32bit Windows VM or machine. (64bit is okay if your target platform supports it)
 - [OpenSSL for Windows](https://slproweb.com/download/Win32OpenSSL-1_1_0b.exe).
-  - You might have to add this to your path...to test that, in command prompt if you can type `openssl` then it works properly.
+  - You might have to add this to your path...to test that, in command prompt if you can type `openssl` then it works properly. If that throws an exception, then you need to add `openssl` to your path:
+    - Right click `My Computer` and select `Properties`.
+    - Click `Advanced`.
+    - Click `Environment Variables`.
+    - Edit `Path`.
+    - Append `;C:\OpenSSL-Win32\bin`.
+    - Save and exit.
 - [Visual Studio C++ Compiler for Python 2.7](https://www.microsoft.com/en-us/download/details.aspx?id=44266).
 - [Visual Studio C++ Redistributable](https://www.microsoft.com/en-us/download/details.aspx?id=29).
 - [Python 2.7](https://www.python.org/downloads/release/python-2713/).
