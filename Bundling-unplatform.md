@@ -57,7 +57,7 @@ Make sure that you `apt-get` install the following packages:
 - libffi-dev
 
 # Making sure you have GitHub set up locally
-Since the tool repositories are currently private, you will need to have SSH keys set up on your GitHub account, on the build platform. Please follow the instructions [here](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/) on how to do that.
+Since the tool repositories are currently private, you will need to have SSH keys set up on your GitHub account, on the build machine. Please follow the instructions [here](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/) on how to do that.
 
 # Installing unplatform dependencies
 Once you have the above software installed, you need to install the python dependencies (preferably into a virtual environment or Docker container) using the command prompt or git bash:
