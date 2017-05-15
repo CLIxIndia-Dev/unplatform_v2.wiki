@@ -28,6 +28,7 @@ The build scripts assume that certain software is installed on your build system
 ## Required software
 - 32bit Windows VM or machine. (64bit is okay if your target platform supports it)
 - [OpenSSL for Windows](https://slproweb.com/products/Win32OpenSSL.html).
+  - Be sure to choose the installer recommended for software developers.
   - You might have to add this to your path...to test that, in command prompt if you can type `openssl` then it works properly. If that throws an exception, then you need to add `openssl` to your path:
     - Right click `My Computer` and select `Properties`.
     - Click `Advanced`.
