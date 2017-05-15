@@ -35,6 +35,7 @@ The build scripts assume that certain software is installed on your build system
     - Click `Advanced`.
     - Click `Environment Variables`.
     - Edit `Path` in `System Variables` (**not** `User Variables`).
+
     - Click `New` in the variable window.
     - Type in `C:\OpenSSL-Win32\bin`, and save that.
     - Save and exit the `Properties` modal.
