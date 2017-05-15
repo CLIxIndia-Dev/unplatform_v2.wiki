@@ -35,7 +35,8 @@ The build scripts assume that certain software is installed on your build system
     - Click `Advanced`.
     - Click `Environment Variables`.
     - Edit `Path` in `System Variables` (**not** `User Variables`).
-    - Append `%USERPROFILE%\AppData\Local\Microsoft\WindowsApps` with `;C:\OpenSSL-Win32\bin`.
+    - Click `New` in the variable window.
+    - Type in `C:\OpenSSL-Win32\bin`, and save that.
     - Save and exit the `Properties` modal.
     - Open Command Prompt and type `openssl` and press the return button. If the command path changes to `OpenSSL>`, you've successfully installed OpenSSL and configured your system path to use OpenSSL.
 - [Visual Studio C++ Compiler for Python 2.7](https://www.microsoft.com/en-us/download/details.aspx?id=44266).
@@ -47,7 +48,10 @@ The build scripts assume that certain software is installed on your build system
     - Click `Advanced`.
     - Click `Environment Variables`.
     - Edit `Path` in `System Variables` (**not** `User Variables`).
-    - Append to the existing Path: `;C:\Python27;C:\Python27\Scripts` (the `;` separates each individual path entry).
+    - Click `New` in the variable window.
+    - Type in `C:\Python27`, and save that.
+    - Click `New` again.
+    - Type in `C:\Python27\Scripts`, and save that.
     - Save and exit the `Properties` modal.
     - Open Command Prompt and type `python` and press the return button. If the command path changes to `>>>`, you've successfully installed Python and configured your system path to use Python.
 - [Git for Windows](https://github.com/git-for-windows/git/releases/download/v2.10.1.windows.1/Git-2.10.1-32-bit.exe).
