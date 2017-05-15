@@ -58,10 +58,10 @@ The build scripts assume that certain software is installed on your build system
     - Save and exit the `Properties` modal.
     - Open Command Prompt and type `python` and press the return button. If the command path changes to `>>>`, you've successfully installed Python and configured your system path to use Python.
 - [Git for Windows](https://github.com/git-for-windows/git/releases/download/v2.10.1.windows.1/Git-2.10.1-32-bit.exe).
-- [Node.js](https://nodejs.org/dist/v4.6.0/node-v4.6.0-x86.msi).
+- [Node.js](https://nodejs.org/dist/v6.10.3/node-v6.10.3.pkg).
 - [Yarn](https://yarnpkg.com/docs/install/).
   - Depends on `node.js`. Install that first.
-- [Zip for Windows](http://gnuwin32.sourceforge.net/packages/zip.htm).
+- [GNU zip for Windows](http://gnuwin32.sourceforge.net/packages/zip.htm). Note that this is a command-line only tool, once it is installed.
 - Virtualenv: `pip install virtualenv`
   - Depends on Python. Install that first.
 - [Virtualenv wrapper](https://github.com/davidmarble/virtualenvwrapper-win/).
