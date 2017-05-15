@@ -9,7 +9,7 @@ Before you build, you need to do the following:
 4. Install unplatform dependencies
 5. Run the unplatform build script
 
-The instructions for these three steps are below.
+The instructions for these steps are below.
 
 ## Tools included in build
 The build script fetches and builds all of the tools and sub-packages that are required for `unplatform` to work. This includes:
