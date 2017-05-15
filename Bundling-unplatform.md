@@ -41,12 +41,24 @@ The build scripts assume that certain software is installed on your build system
 - [Visual Studio C++ Compiler for Python 2.7](https://www.microsoft.com/en-us/download/details.aspx?id=44266).
 - [Visual Studio C++ Redistributable](https://www.microsoft.com/en-us/download/details.aspx?id=29).
 - [Python 2.7](https://www.python.org/downloads/release/python-2713/).
+  - You might have to modify your system path to use Python in the command line. To test this, open Command Prompt and type `python`. If that command throws an exception, add `python` to your path by doing the following:
+    - Close Command Prompt.
+    - Right click `My Computer` and select `Properties`.
+    - Click `Advanced`.
+    - Click `Environment Variables`.
+    - Edit `Path`.
+    - Append to the existing Path: `;C:\Python27;C:\Python27\Scripts` (the `;` separates each individual path entry).
+    - Save and exit the `Properties` modal.
+    - Open Command Prompt and type `python` and press the return button. If the command path changes to `>>>`, you've successfully installed Python and configured your system path to use Python.
 - [Git for Windows](https://github.com/git-for-windows/git/releases/download/v2.10.1.windows.1/Git-2.10.1-32-bit.exe).
 - [Node.js](https://nodejs.org/dist/v4.6.0/node-v4.6.0-x86.msi).
 - [Yarn](https://yarnpkg.com/docs/install/).
+  - Depends on `node.js`. Install that first.
 - [Zip for Windows](http://gnuwin32.sourceforge.net/packages/zip.htm).
 - Virtualenv: `pip install virtualenv`
+  - Depends on Python. Install that first.
 - [Virtualenv wrapper](https://github.com/davidmarble/virtualenvwrapper-win/).
+  - Depends on `virtualenv`. Install that first.
 
 ## Packages for Ubuntu
 Make sure that you `apt-get` install the following packages:
