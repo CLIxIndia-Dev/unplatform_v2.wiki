@@ -52,6 +52,7 @@ The build scripts assume that certain software is installed on your build system
 ![System Variables modal](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/unplatform_v2/imgs/system-variables-modal.png "System variables modal")
     - Click `New` in the variable window.
     - Type in `C:\Python27`, and save that.
+    - `Edit` the `Path` again.
     - Click `New` again.
     - Type in `C:\Python27\Scripts`, and save that.
     - Save and exit the `Properties` modal.
