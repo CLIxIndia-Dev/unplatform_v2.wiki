@@ -49,7 +49,7 @@ The build scripts assume that certain software is installed on your build system
     - Click `Advanced`.
     - Click `Environment Variables`.
     - Edit `Path` in `System Variables` (**not** `User Variables`).
-![System Variables modal](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/unplatform_v2/imgs/system-variables-modal.png "System variables modal")
+![System Variables modal](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/unplatform_v2/imgs/start_page.png "System variables modal")
     - Click `New` in the variable window.
     - Type in `C:\Python27`, and save that.
     - Click `New` again.
