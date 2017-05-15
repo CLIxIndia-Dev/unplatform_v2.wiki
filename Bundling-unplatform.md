@@ -29,13 +29,15 @@ The build scripts assume that certain software is installed on your build system
 - 32bit Windows VM or machine. (64bit is okay if your target platform supports it)
 - [OpenSSL for Windows](https://slproweb.com/products/Win32OpenSSL.html).
   - Be sure to choose the installer that's compatible with your machine *and* is recommended for software developers. For example: if your virtual machine is running 32-bit Windows, select the 32-bit version of OpenSSL recommended for software developers.
-  - You might have to add this to your path...to test that, in command prompt if you can type `openssl` then it works properly. If that throws an exception, then you need to add `openssl` to your path:
+  - You might have to modify your system path to use OpenSSL in the command line. To test this, open Command Prompt and type `openssl`. If that command throws an exception, add `openssl` to your path by doing the following:
+    - Close Command Prompt.
     - Right click `My Computer` and select `Properties`.
     - Click `Advanced`.
     - Click `Environment Variables`.
     - Edit `Path`.
-    - Append `;C:\OpenSSL-Win32\bin`.
-    - Save and exit.
+    - Append `%USERPROFILE%\AppData\Local\Microsoft\WindowsApps` with `;C:\OpenSSL-Win32\bin`.
+    - Save and exit the `Properties` modal.
+    - Open Command Prompt and type `openssl` and press the return button. If the command path changes to `OpenSSL>`, you've successfully installed OpenSSL and configured your system path to use OpenSSL.
 - [Visual Studio C++ Compiler for Python 2.7](https://www.microsoft.com/en-us/download/details.aspx?id=44266).
 - [Visual Studio C++ Redistributable](https://www.microsoft.com/en-us/download/details.aspx?id=29).
 - [Python 2.7](https://www.python.org/downloads/release/python-2713/).
