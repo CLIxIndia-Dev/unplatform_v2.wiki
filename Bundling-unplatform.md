@@ -81,9 +81,37 @@ Make sure that you `apt-get` install the following packages:
 # Making sure you have GitHub set up locally
 Since the GitHub tool repositories are currently private, you will need to have SSH keys set up on your GitHub account, on the build machine. Please follow the instructions [here](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/) on how to do that.
 
-# Installing unplatform dependencies
-Once you have the above software installed, you need to install the python dependencies (preferably into a virtual environment or Docker container) using the command prompt or git bash:
+# Clone the unplatform repository
+In Git `bash` or Command Prompt, clone the `unplatform` repository into a project directory:
 
+```
+git clone https://github.com/CLIxIndia-Dev/unplatform_v2.git
+```
+
+# Installing unplatform dependencies
+Once you have the above software installed, you need to install the python dependencies (preferably into a virtual environment) using the command prompt or git bash:
+
+## Setting up a virtual environment
+In Git `bash` or Command Prompt, create a virtual environment:
+
+```
+mkvirtualenv unplatform
+```
+
+This will automatically create and then activate the virtual environment. Your prompt should show the name of the environment, like:
+
+```
+C:\Users\you> mkvirtualenv unplatform-demo
+New python executable in C:\Users\you\Envs\unplatform-demo\Scripts\python.exe
+Installing setuptools, pip, wheel...done.
+
+(unplatform-demo) C:\Users\you>
+```
+
+To learn more about virtual environments, you can read more [here](http://docs.python-guide.org/en/latest/dev/virtualenvs/).
+
+## Installing dependencies into your virtual environment
+Once you have a virtual environment, you can run:
 ```
 pip install -r requirements.txt
 ```
