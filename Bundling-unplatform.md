@@ -34,7 +34,7 @@ The build scripts assume that certain software is installed on your build system
     - Right click `My Computer` and select `Properties`.
     - Click `Advanced`.
     - Click `Environment Variables`.
-    - Edit `Path`.
+    - Edit `Path` in `System Variables` (**not** `User Variables`).
     - Append `%USERPROFILE%\AppData\Local\Microsoft\WindowsApps` with `;C:\OpenSSL-Win32\bin`.
     - Save and exit the `Properties` modal.
     - Open Command Prompt and type `openssl` and press the return button. If the command path changes to `OpenSSL>`, you've successfully installed OpenSSL and configured your system path to use OpenSSL.
@@ -46,7 +46,7 @@ The build scripts assume that certain software is installed on your build system
     - Right click `My Computer` and select `Properties`.
     - Click `Advanced`.
     - Click `Environment Variables`.
-    - Edit `Path`.
+    - Edit `Path` in `System Variables` (**not** `User Variables`).
     - Append to the existing Path: `;C:\Python27;C:\Python27\Scripts` (the `;` separates each individual path entry).
     - Save and exit the `Properties` modal.
     - Open Command Prompt and type `python` and press the return button. If the command path changes to `>>>`, you've successfully installed Python and configured your system path to use Python.
