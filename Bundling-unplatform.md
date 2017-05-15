@@ -49,6 +49,7 @@ The build scripts assume that certain software is installed on your build system
     - Click `Advanced`.
     - Click `Environment Variables`.
     - Edit `Path` in `System Variables` (**not** `User Variables`).
+[System Variables modal](imgs/system-variables-modal.png).
     - Click `New` in the variable window.
     - Type in `C:\Python27`, and save that.
     - Click `New` again.
