@@ -5,7 +5,9 @@ Before you build, you need to do the following:
 
 1. Install the build platform dependencies
 2. Set up GitHub SSH keys
-3. Install unplatform dependencies
+3. Clone the unplatform repository
+4. Install unplatform dependencies
+5. Run the unplatform build script
 
 The instructions for these three steps are below.
 
