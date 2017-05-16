@@ -112,8 +112,17 @@ Installing setuptools, pip, wheel...done.
 
 To learn more about virtual environments, you can read more [here](http://docs.python-guide.org/en/latest/dev/virtualenvs/).
 
+## Activiting an existing virtual environment
+If you've already done the above steps and want to activate / use an existing virtual environment, at the command line you can type:
+
+```
+workon unplatform-demo
+```
+
+Your prompt should change to reflect the active environment. Now you can continue building `unplatform`.
+
 ## Installing dependencies into your virtual environment
-Once you have a virtual environment, you can run:
+Once you have a virtual environment, you can run this to install / update the project dependencies. You should run this every time you pull from the repository with updated code:
 ```
 pip install -r requirements.txt
 ```
@@ -121,7 +130,7 @@ pip install -r requirements.txt
 # Running the build script
 **NOTE:** for transfer size reasons, ideally you have no ePubs in your `modules/` directory when running the build script, otherwise they will get included in the `zip` file and potentially create a 1GB+ file.
 
-You need to bundle on the target deployment platform. For example, to get a Windows bundle, you run `build_script_all_ssl.sh` on Windows. After cloning / updating the repository:
+You need to bundle on the target deployment platform. For example, to get a Windows bundle, you run `build_script_all_ssl.sh` on Windows. After cloning / updating the repository and dependencies:
 
 ```
 git pull
@@ -147,3 +156,14 @@ Then re-run the build script.
 Because the build scripts automatically fetch the latest `qbank` bundle from [this github repo](https://github.com/CLIxIndia-Dev/qbank-lite-bundles), in order to update the `qbank` version included with `unplatform`, you need to bundle `qbank` separately and push the bundle to that repository.
 
 Follow the instructions [here](https://github.com/CLIxIndia-Dev/qbank-lite/wiki/Bundling-qbank) to do that.
+
+# TL;DR version
+(once you have all the dependencies installed)
+
+In a command prompt window:
+1. cd unplatform_v2
+2. workon unplatform-v2
+3. git pull
+4. pip install -r requirements.txt
+5. cd scripts\build_scripts
+6. build_script_all_ssl.sh
