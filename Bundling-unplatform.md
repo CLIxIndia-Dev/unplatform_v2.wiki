@@ -27,7 +27,7 @@ The build script fetches and builds all of the tools and sub-packages that are r
 # Installing build platform dependencies
 The build scripts assume that certain software is installed on your build system. Many of these packages come pre-installed on OS X and Linux, but may not be. Some packages are Windows-specific and can be ignored for other platforms. Because the main target platform is Windows, this section will assume you are setting up a Windows build system.
 
-## Required software
+## Required software (Windows)
 - 32bit Windows VM or machine. (64bit is okay if your target platform supports it)
 - [OpenSSL for Windows](https://slproweb.com/products/Win32OpenSSL.html).
   - Be sure to choose the installer that's compatible with your machine *and* is recommended for software developers. For example: if your virtual machine is running 32-bit Windows, select the 32-bit version of OpenSSL recommended for software developers.
@@ -69,7 +69,7 @@ The build scripts assume that certain software is installed on your build system
 - [Virtualenv wrapper](https://github.com/davidmarble/virtualenvwrapper-win/).
   - Depends on `virtualenv`. Install that first.
 
-## Packages for Ubuntu
+## Required Software (Ubuntu)
 Make sure that you `apt-get` install the following packages:
 
 - lib32z1-dev
@@ -158,8 +158,17 @@ Because the build scripts automatically fetch the latest `qbank` bundle from [th
 Follow the instructions [here](https://github.com/CLIxIndia-Dev/qbank-lite/wiki/Bundling-qbank) to do that.
 
 # TL;DR version
+## Initial build
 (once you have all the dependencies installed)
+In a command prompt window:
+1. mkvirtualenv unplatform-v2
+2. git clone https://github.com/CLIxIndia-Dev/unplatform_v2.git
+3. cd unplatform_v2
+4. pip install -r requirements.txt
+5. cd scripts\build_scripts
+6. build_script_all_ssl.sh
 
+## Subsequent builds 
 In a command prompt window:
 1. cd unplatform_v2
 2. workon unplatform-v2
