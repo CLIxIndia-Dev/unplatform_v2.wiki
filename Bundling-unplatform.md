@@ -83,6 +83,28 @@ Make sure that you `apt-get` install the following packages:
 # Making sure you have GitHub set up locally
 Since the GitHub tool repositories are currently private, you will need to have SSH keys set up on your GitHub account, on the build machine. Please follow the instructions [here](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/) on how to do that.
 
+# TL;DR version
+## Initial build
+(once you have all the dependencies installed)
+In a command prompt window:
+1. mkvirtualenv unplatform-v2
+2. git clone https://github.com/CLIxIndia-Dev/unplatform_v2.git
+3. cd unplatform_v2
+4. pip install -r requirements.txt
+5. cd scripts\build_scripts
+6. build_script_all_ssl.sh
+
+## Subsequent builds 
+In a command prompt window:
+1. cd unplatform_v2
+2. workon unplatform-v2
+3. git pull
+4. pip install -r requirements.txt
+5. cd scripts\build_scripts
+6. build_script_all_ssl.sh
+
+More detailed instructions are below.
+
 # Clone the unplatform repository
 In Git `bash` or Command Prompt, clone the `unplatform` repository into a project directory:
 
@@ -156,23 +178,3 @@ Then re-run the build script.
 Because the build scripts automatically fetch the latest `qbank` bundle from [this github repo](https://github.com/CLIxIndia-Dev/qbank-lite-bundles), in order to update the `qbank` version included with `unplatform`, you need to bundle `qbank` separately and push the bundle to that repository.
 
 Follow the instructions [here](https://github.com/CLIxIndia-Dev/qbank-lite/wiki/Bundling-qbank) to do that.
-
-# TL;DR version
-## Initial build
-(once you have all the dependencies installed)
-In a command prompt window:
-1. mkvirtualenv unplatform-v2
-2. git clone https://github.com/CLIxIndia-Dev/unplatform_v2.git
-3. cd unplatform_v2
-4. pip install -r requirements.txt
-5. cd scripts\build_scripts
-6. build_script_all_ssl.sh
-
-## Subsequent builds 
-In a command prompt window:
-1. cd unplatform_v2
-2. workon unplatform-v2
-3. git pull
-4. pip install -r requirements.txt
-5. cd scripts\build_scripts
-6. build_script_all_ssl.sh
