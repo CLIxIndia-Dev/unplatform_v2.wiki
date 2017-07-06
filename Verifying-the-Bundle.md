@@ -1,0 +1,1 @@
+Once you've generated a bundle, you should test that it works.
