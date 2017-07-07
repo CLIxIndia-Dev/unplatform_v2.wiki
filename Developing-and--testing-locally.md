@@ -15,7 +15,7 @@ python main.py
 However, if you have not built the ui, all you will see at `https://localhost:8888` is a blank screen. To solve that, build the UI files, first.
 
 # Building the UI files
-Because we don't know of a "hot reload" module for `web.py` that interfaces with `node.js`, you have to first compile / build the UI files with `npm` or `yarn`. Follow the instructions below. More detailed information on how to set this up is on [this page](#).
+Because we don't know of a "hot reload" module for `web.py` that interfaces with `node.js`, you have to first compile / build the UI files with `npm` or `yarn`. Follow the instructions below.
 
 ```
 yarn compile:ui
