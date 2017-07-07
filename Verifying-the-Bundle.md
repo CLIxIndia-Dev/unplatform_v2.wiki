@@ -29,13 +29,13 @@ If this is the first time you've launched the specific version of `unplatform`, 
 ![Windows firewall warning about unplatform](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/unplatform_v2/imgs/windows_firewall_warning.png)
 
 # Download and Install qbank data
-1) Download [this](https://www.dropbox.com/s/u5lg5llubbibkoe/webapps.zip?dl=0) `qbank` data dump
+1) Download [this qbank data dump](https://www.dropbox.com/s/u5lg5llubbibkoe/webapps.zip?dl=0)
 2) Unzip it and drag the resulting `webapps` folder into the `unplatform` folder, so that it is sibling to the `qbank` executable, like below.
 
 ![Putting the webapps data bundle next to the qbank executable](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/unplatform_v2/imgs/qbank_webapps_data.png)
 
 # Download and Install unplatform modules
-1) Download [this](https://www.dropbox.com/s/axf1h44amgpr451/modules.zip?dl=0) set of `unplatform` modules
+1) Download [this set of unplatform modules](https://www.dropbox.com/s/axf1h44amgpr451/modules.zip?dl=0)
 2) Unzip it and drag the `modules` folder into the existing `modules` folder. Do **not** overwrite the existing `Tools` folder (the format of the tools has changed over time, and may not be compatible with older data).
 
 ![Putting the module data bundle next to the unplatform executable](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/unplatform_v2/imgs/unplatform_modules_data.png)
