@@ -11,7 +11,7 @@ Client-side code is located in the `ui/` directory, and uses the [react-redux st
 Located in the `scripts/` directory, these have various uses.
 
 ## build_scripts
-Located in `scripts/build_scripts/`, these three scripts bundle `unplatform` for Windows / OS X / Linux. There is an attempt to unify them into a [single script](https://github.com/CLIxIndia-Dev/unplatform_v2/pull/33), but that has not been merged in yet. The Windows script is usually kept most up to date, since that is the target deployment platform. The others are not guaranteed to be current.
+Located in `scripts/build_scripts/`, there is a single script that bundles for Windows / OS X / Linux via OS detection. The Windows portion of the script is usually kept most up to date, since that is the target deployment platform. The others are not guaranteed to be current, though we have built on OS X successfully.
 
 More instructions for using these scripts is located on the bundling page.
 
