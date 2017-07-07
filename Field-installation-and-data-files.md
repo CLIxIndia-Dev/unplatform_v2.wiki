@@ -22,7 +22,7 @@ modules/
 
 # qbank data
 ## Generating the file dump from qbank
-To make sure the assessments function properly in all of the included activities, the corresponding `qbank` data dump must be included with `unplatform`. These have to be generated in a "filesystem" format, where the data is stored as `json` files on filespace. An example script that exports the data from MongoDB is available [here](https://gist.github.com/cjshawMIT/07b646ee168584480ac92538e22f13a7). The actual media files need to be included in this bundle as well, and are located in the `webapps/CLIx/datastore/repository/AssetContent/` directory (wherever `qbank` is installed on your server).
+To make sure the assessments function properly in all of the included activities, the corresponding `qbank` data dump must be included with `unplatform`. These have to be generated in a "filesystem" format, where the data is stored as `json` files on filespace. An example script that exports the data from MongoDB is available [in this gist](https://gist.github.com/cjshawMIT/07b646ee168584480ac92538e22f13a7). The actual media files need to be included in this bundle as well, and are located in the `webapps/CLIx/datastore/repository/AssetContent/` directory (wherever `qbank` is installed on your server).
 
 For example, we use a Jenkin's job that does the following:
 
