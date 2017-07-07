@@ -18,7 +18,7 @@ The build script fetches and builds all of the tools and sub-packages that are r
 2. [Content player](https://github.com/CLIxIndia-Dev/content_player).
 3. [Open assessments player](https://github.com/CLIxIndia-Dev/OpenAssessmentsClient).
 4. [Police Quad](https://github.com/CLIxIndia-Dev/policequad).
-5. [Run kitty run](https://github.com/CLIxIndia-Dev/biomechanic).
+5. [Run kitty run](https://github.com/CLIxIndia-Dev/runkittyrun).
 6. [Physics video player](https://github.com/CLIxIndia-Dev/physics-video-player).
 7. [Open story tool](https://github.com/CLIxIndia-Dev/open-story-tool).
 8. [Turtle blocks](https://github.com/CLIxIndia-Dev/turtle-blocks).
@@ -81,7 +81,7 @@ Make sure that you `apt-get` install the following packages:
 - libffi-dev
 
 # Making sure you have GitHub set up locally
-Since the GitHub tool repositories are currently private, you will need to have SSH keys set up on your GitHub account, on the build machine. Please follow the instructions [here](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/) on how to do that.
+Since the GitHub tool repositories are currently private, you will need to have SSH keys set up on your GitHub account, on the build machine. Please follow the [Github instructions](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/) on how to do that.
 
 # TL;DR version
 ## Initial build
@@ -132,7 +132,7 @@ Installing setuptools, pip, wheel...done.
 (unplatform-demo) C:\Users\you>
 ```
 
-To learn more about virtual environments, you can read more [here](http://docs.python-guide.org/en/latest/dev/virtualenvs/).
+To learn more about virtual environments, you can read more on [python-guide.org](http://docs.python-guide.org/en/latest/dev/virtualenvs/).
 
 ## Activiting an existing virtual environment
 If you've already done the above steps and want to activate / use an existing virtual environment, at the command line you can type:
@@ -175,6 +175,6 @@ npm rebuild node-sass
 Then re-run the build script.
 
 # Updating the qbank executable
-Because the build scripts automatically fetch the latest `qbank` bundle from [this github repo](https://github.com/CLIxIndia-Dev/qbank-lite-bundles), in order to update the `qbank` version included with `unplatform`, you need to bundle `qbank` separately and push the bundle to that repository.
+Because the build scripts automatically fetch the latest `qbank` bundle from [this qbank-lite github repo](https://github.com/CLIxIndia-Dev/qbank-lite-bundles), in order to update the `qbank` version included with `unplatform`, you need to bundle `qbank` separately and push the bundle to that repository.
 
-Follow the instructions [here](https://github.com/CLIxIndia-Dev/qbank-lite/wiki/Bundling-qbank) to do that.
+Follow the instructions [in the qbank wiki](https://github.com/CLIxIndia-Dev/qbank-lite/wiki/Bundling-qbank) to do that.
