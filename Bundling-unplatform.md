@@ -18,7 +18,7 @@ The build script fetches and builds all of the tools and sub-packages that are r
 2. [Content player](https://github.com/CLIxIndia-Dev/content_player).
 3. [Open assessments player](https://github.com/CLIxIndia-Dev/OpenAssessmentsClient).
 4. [Police Quad](https://github.com/CLIxIndia-Dev/policequad).
-5. [Run kitty run](https://github.com/CLIxIndia-Dev/runkittyrun).
+5. [Biomechanic](https://github.com/CLIxIndia-Dev/runkittyrun).
 6. [Physics video player](https://github.com/CLIxIndia-Dev/physics-video-player).
 7. [Open story tool](https://github.com/CLIxIndia-Dev/open-story-tool).
 8. [Turtle blocks](https://github.com/CLIxIndia-Dev/turtle-blocks).
