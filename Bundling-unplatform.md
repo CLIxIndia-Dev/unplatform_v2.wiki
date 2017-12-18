@@ -22,7 +22,16 @@ The build script fetches and builds all of the tools and sub-packages that are r
 6. [Physics video player](https://github.com/CLIxIndia-Dev/physics-video-player).
 7. [Open story tool](https://github.com/CLIxIndia-Dev/open-story-tool).
 8. [Turtle blocks](https://github.com/CLIxIndia-Dev/turtle-blocks).
-9. [Audio record tool](https://github.com/CLIxIndia-Dev/audio-record-tool).
+9. StarLogoNova simulations.
+10. [Rotation of Earth Animation](https://github.com/CLIxIndia-Dev/Rotation_of_Earth_Animation).
+11. [Motions of the Moon](https://github.com/CLIxIndia-Dev/Motions_of_the_Moon_Animation).
+12. [Planet Trek](https://github.com/CLIxIndia-Dev/Astroamer_Planet_Trek_Activity).
+13. [Element Hunt](https://github.com/CLIxIndia-Dev/Astroamer_Element_Hunt_Activity).
+14. [Solar System Animation](https://github.com/CLIxIndia-Dev/Solar_System_Animation).
+15. [Moon Track](https://github.com/CLIxIndia-Dev/Astroamer_Moon_Track).
+16. [Ratio Patterns](https://github.com/CLIxIndia-Dev/Ratio-Patterns).
+17. [Ice Cubes in Lemonade](https://github.com/CLIxIndia-Dev/Ice-cubes-in-lemonade).
+18. [Food Sharing](https://github.com/CLIxIndia-Dev/food_sharing_tool).
 
 # Installing build platform dependencies
 The build scripts assume that certain software is installed on your build system. Many of these packages come pre-installed on OS X and Linux, but may not be. Some packages are Windows-specific and can be ignored for other platforms. Because the main target platform is Windows, this section will assume you are setting up a Windows build system.
