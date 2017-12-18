@@ -7,3 +7,4 @@ Unplatform v2 is the second iteration of a simple, standalone LMS-like platform,
 3. [Bundling and what is included](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Bundling-unplatform).
 4. [Field installation and data files](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Field-installation-and-data-files).
 5. [Verifying the bundle](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Verifying-the-Bundle).
+6. [Interactive tools](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Interactive-Tools).
