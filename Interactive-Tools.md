@@ -55,4 +55,8 @@ For a localized tool, like `Ice-cubes-in-lemonade`, you need to match the folder
 https://localhost:8888/static/Ice-cubes-in-lemonade/{two-digit-locale}/Activity1/index.html
 ```
 
-Basically, you have to find the exact `index.html` file in the `static` directory, and link to that.
+Basically, you have to find the exact `index.html` file in the `static` directory in a bundled version of unplatform, and link to that. In general, the format is:
+
+```
+https://localhost:8888/static/<GitHub repository name>/<path to the desired index.html file>
+```
