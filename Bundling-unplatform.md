@@ -51,8 +51,8 @@ The build scripts assume that certain software is installed on your build system
     - Type in `C:\OpenSSL-Win32\bin`, and save that.
     - Save and exit the `Properties` modal.
     - Open Command Prompt and type `openssl` and press the return button. If the command path changes to `OpenSSL>`, you've successfully installed OpenSSL and configured your system path to use OpenSSL.
-- [Visual Studio C++ Compiler for Python 2.7](https://www.microsoft.com/en-us/download/details.aspx?id=44266).
-- [Visual Studio C++ Redistributable](https://www.microsoft.com/en-us/download/details.aspx?id=29).
+- ~~[Visual Studio C++ Compiler for Python 2.7](https://www.microsoft.com/en-us/download/details.aspx?id=44266).~~
+- ~~[Visual Studio C++ Redistributable](https://www.microsoft.com/en-us/download/details.aspx?id=29).~~
 - [Python 2.7](https://www.python.org/downloads/release/python-2713/).
   - You might have to modify your system path to use Python in the command line. To test this, open Command Prompt and type `python`. If that command throws an exception, add `python` to your path by doing the following:
     - Close Command Prompt.
