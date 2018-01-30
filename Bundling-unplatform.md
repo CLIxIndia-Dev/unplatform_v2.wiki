@@ -102,6 +102,7 @@ In a command prompt window:
 4. pip install -r requirements.txt
 5. cd scripts\build_scripts
 6. build_script_all_ssl.sh
+7. Add modules and data manually into the generated bundle. [Read this documentation](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Field-installation-and-data-files).
 
 ## Subsequent builds 
 In a command prompt window:
@@ -111,6 +112,7 @@ In a command prompt window:
 4. pip install -r requirements.txt
 5. cd scripts\build_scripts
 6. build_script_all_ssl.sh
+7. Add modules and data manually into the generated bundle. [Read this documentation](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Field-installation-and-data-files).
 
 More detailed instructions are below.
 
@@ -182,6 +184,9 @@ npm rebuild node-sass
 ```
 
 Then re-run the build script.
+
+# Next steps
+Now that you have a bundled version of `unplatform`, you will need to add in the CLIx modules and assessment data. To do so, follow the documentation on the [field installation and data files wiki page](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Field-installation-and-data-files).
 
 # Updating the qbank executable
 Because the build scripts automatically fetch the latest `qbank` bundle from [this qbank-lite github repo](https://github.com/CLIxIndia-Dev/qbank-lite-bundles), in order to update the `qbank` version included with `unplatform`, you need to bundle `qbank` separately and push the bundle to that repository.
