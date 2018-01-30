@@ -102,7 +102,8 @@ In a command prompt window:
 4. pip install -r requirements.txt
 5. cd scripts\build_scripts
 6. build_script_all_ssl.sh
-7. Add modules and data manually into the generated bundle. [Read this documentation](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Field-installation-and-data-files).
+
+Then, add modules and data manually into the generated bundle. [Read this documentation](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Field-installation-and-data-files).
 
 ## Subsequent builds 
 In a command prompt window:
@@ -112,7 +113,9 @@ In a command prompt window:
 4. pip install -r requirements.txt
 5. cd scripts\build_scripts
 6. build_script_all_ssl.sh
-7. Add modules and data manually into the generated bundle. [Read this documentation](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Field-installation-and-data-files).
+
+
+Then, add modules and data manually into the generated bundle. [Read this documentation](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Field-installation-and-data-files).
 
 More detailed instructions are below.
 
