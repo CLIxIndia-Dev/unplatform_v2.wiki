@@ -1,5 +1,5 @@
-# Bundling script
-This script is located at `scripts/build_scripts`. There is one script for Windows / Linux / OS X, but it has to be run on the final target platform. i.e. to build for Windows, you run the script on a Windows machine.
+# Script for basic bundle
+This script is located at `scripts/build_scripts/build_script_all_ssl.sh`. There is one script for Windows / Linux / OS X, but it has to be run on the final target platform. i.e. to build for Windows, you run the script on a Windows machine.
 
 Before you build, you need to do the following:
 
