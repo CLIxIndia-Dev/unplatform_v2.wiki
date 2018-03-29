@@ -1,3 +1,5 @@
+The basic bundle automates many required steps in the unplatform build process, and is the starting point for creating your own final, customized unplatform distribution. It pulls in all of the necessary software components, initializes the web sessions database, and also provides some useful platform-specific scripts. In short, it automates many of the in-the-weeds tasks and codifies knowledge about the unplatform components.
+
 # Script for basic bundle
 This script is located at `scripts/build_scripts/build_script_all_ssl.sh`. There is one script for Windows / Linux / OS X, but it has to be run on the final target platform. i.e. to build for Windows, you run the script on a Windows machine.
 
