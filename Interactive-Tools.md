@@ -31,16 +31,30 @@ static/
   |- policequad/
   |- Ratio-Patterns/
   |- Rotation_of_Earth_Animation/
-  |- runkittyrun/  (biomechanic)
+  |- runkittyrun/
   |- Solar_System_Animation/
   |- StarLogoNova/
   |- turtle-blocks/
 ```
 
+For these tools to appear in the unplatform Tools splash screen (as below), you have to provide an `iframe` wrapper. These wrappers allow some flexibility in automatically selecting a [language subdirectory](#languages) depending on the unplatform configuration.
+
+![Tools screen where you can pick from many interactive tools](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/unplatform_v2/imgs/architecture/tools-splash.png)
+
+Example `iframes` can be found in [the modules/Tools directory](https://github.com/CLIxIndia-Dev/unplatform_v2/tree/master/modules/Tools) of the repository.
+
 # Languages
 For the tools that are multi-language (all except `open-story-tool`, `physics-video-player`, `turtle-blocks`), the tool content will automatically show up in the language that unplatform is configured to (in the school configuration page).
 
 **NOTE** that the tool name in the UI (when selecting a tool from the list) depends on the **directory** name in `static`, so to localize that string, you have to change the actual directory name.
+
+For example, `Ice Cubes in Lemonade` has [three language folders](https://github.com/CLIxIndia-Dev/Ice-cubes-in-lemonade): `en`, `hi`, and `te`. The `iframe` file provides a template string:
+
+```
+<iframe title="Ice Cubes in Lemonade Activity 1" name="frame" frameBorder="0" src="/static/Ice-cubes-in-lemonade/${lang}/Activity1/index.html" style="position: absolute; left: 0; top: 0; width: 100%; height:100vh;" allowfullscreen></iframe>
+```
+
+with parameter `${lang}` that selects the `index.html` file from the appropriate folder. This `${lang}` value corresponds to the language that unplatform is configured for.
 
 # Accessing Tools Directly
 For some `gstudio` lessons, they reference the tools directly instead of asking the students to navigate to the `Tools` page and selecting a tool. Depending on if the tool has been localized or not, the URL can be calculated from the base unplatform URL. For example, `open-story-tool` is not localized, so its URL will be:
