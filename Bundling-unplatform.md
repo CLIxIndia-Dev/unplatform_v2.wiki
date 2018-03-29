@@ -9,6 +9,8 @@ The first step to building your own, customized unplatform distribution is to ru
 # How to Customize the Build
 After running the build script, you may want to customize the `unplatform` for final distribution. This could mean adding ePubs, adding new interactive tools, or even removing some features. The following diagrams provide some examples of the steps you could take to customize and create a final, distributable build.
 
+This wiki also includes [example steps for creating a final distributable](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Creating-a-Final-Distributable).
+
 ## CLIx Build
 The CLIx build includes ePubs, assessments, and interactive tools -- it includes all of the features of unplatform. The build process is described in this diagram.
 
