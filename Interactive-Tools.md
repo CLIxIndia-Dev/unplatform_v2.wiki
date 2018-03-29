@@ -48,7 +48,7 @@ For the tools that are multi-language (all except `open-story-tool`, `physics-vi
 
 **NOTE** that the tool name in the UI (when selecting a tool from the list) depends on the **directory** name in `static`, so to localize that string, you have to change the actual directory name.
 
-For example, `Ice Cubes in Lemonade` has [three language folders](https://github.com/CLIxIndia-Dev/Ice-cubes-in-lemonade): `en`, `hi`, and `te`. [Its iframe file](https://github.com/CLIxIndia-Dev/unplatform_v2/blob/master/modules/Tools/Ice%20Cubes%20in%20Lemonade%20-%201/index.html) provides a template string:
+For example, `Ice Cubes in Lemonade` has [three language folders](https://github.com/CLIxIndia-Dev/Ice-cubes-in-lemonade): `en`, `hi`, and `te`, which all show up in `static/Ice-cubes-in-lemonade/` after running the basic build script. [Its corresponding iframe file](https://github.com/CLIxIndia-Dev/unplatform_v2/blob/master/modules/Tools/Ice%20Cubes%20in%20Lemonade%20-%201/index.html) in `modules/Tools/` provides a template string:
 
 ```
 <iframe
