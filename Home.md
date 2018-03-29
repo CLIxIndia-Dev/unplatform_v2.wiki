@@ -17,6 +17,7 @@ A demo of the system can be found at https://unplatform.mit.edu.
 3. [Developing / testing locally](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Developing-and--testing-locally).
 4. [Bundling / Build Options](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Bundling-unplatform).
    - [Basic Bundle](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Creating-a-Basic-Bundle).
+   - [Final Distributable](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Creating-a-Final-Distributable).
 5. [Field installation and data files](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Field-installation-and-data-files).
 6. [Verifying the basic bundle](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Verifying-the-Bundle).
 7. [Interactive tools](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Interactive-Tools).
