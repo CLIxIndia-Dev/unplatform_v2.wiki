@@ -51,13 +51,27 @@ For the tools that are multi-language (all except `open-story-tool`, `physics-vi
 For example, `Ice Cubes in Lemonade` has [three language folders](https://github.com/CLIxIndia-Dev/Ice-cubes-in-lemonade): `en`, `hi`, and `te`. The `iframe` file provides a template string:
 
 ```
-<iframe title="Ice Cubes in Lemonade Activity 1" name="frame" frameBorder="0" src="/static/Ice-cubes-in-lemonade/${lang}/Activity1/index.html" style="position: absolute; left: 0; top: 0; width: 100%; height:100vh;" allowfullscreen></iframe>
+<iframe
+  title="Ice Cubes in Lemonade Activity 1"
+  name="frame"
+  frameBorder="0"
+  src="/static/Ice-cubes-in-lemonade/${lang}/Activity1/index.html"
+  style="position: absolute; left: 0; top: 0; width: 100%; height:100vh;"
+  allowfullscreen>
+</iframe>
 ```
 
 With parameter `${lang}` that selects the `index.html` file from the appropriate folder. This `${lang}` value corresponds to the language that unplatform is configured for. So if unplatform is configured for Telugu, when it renders the tool page, the actual `iframe` code will be:
 
 ```
-<iframe title="Ice Cubes in Lemonade Activity 1" name="frame" frameBorder="0" src="/static/Ice-cubes-in-lemonade/te/Activity1/index.html" style="position: absolute; left: 0; top: 0; width: 100%; height:100vh;" allowfullscreen></iframe>
+<iframe
+  title="Ice Cubes in Lemonade Activity 1"
+  name="frame"
+  frameBorder="0"
+  src="/static/Ice-cubes-in-lemonade/te/Activity1/index.html"
+  style="position: absolute; left: 0; top: 0; width: 100%; height:100vh;"
+  allowfullscreen>
+</iframe>
 ```
 
 # Accessing Tools Directly
