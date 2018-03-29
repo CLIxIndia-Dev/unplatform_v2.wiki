@@ -4,7 +4,7 @@ Unplatform can be flexibly used with several different features, depending on ho
 * Interactive Tool distribution.
 * Assessment engine.
 
-The first step to building your own, customized unplatform distribution is to run the basic build script. This script automates the collection and compilation of software for the above features. More detailed information about running this script and the technical requirements can be found on [this other wiki page](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Creating-a-Basic-Bundle).
+The first step to building your own, customized unplatform distribution is to run the basic build script. This script automates the collection and compilation of software for the above features. More detailed information about running this script and the technical requirements can be found on [this page about the basic bundle](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Creating-a-Basic-Bundle).
 
 # How to Customize the Build
 After running the build script, you may want to customize the `unplatform` for final distribution. This could mean adding ePubs, adding new interactive tools, or even removing some features. The following diagrams provide some examples of the steps you could take to customize and create a final, distributable build.
