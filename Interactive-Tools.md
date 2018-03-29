@@ -54,7 +54,11 @@ For example, `Ice Cubes in Lemonade` has [three language folders](https://github
 <iframe title="Ice Cubes in Lemonade Activity 1" name="frame" frameBorder="0" src="/static/Ice-cubes-in-lemonade/${lang}/Activity1/index.html" style="position: absolute; left: 0; top: 0; width: 100%; height:100vh;" allowfullscreen></iframe>
 ```
 
-with parameter `${lang}` that selects the `index.html` file from the appropriate folder. This `${lang}` value corresponds to the language that unplatform is configured for.
+With parameter `${lang}` that selects the `index.html` file from the appropriate folder. This `${lang}` value corresponds to the language that unplatform is configured for. So if unplatform is configured for Telugu, when it renders the tool page, the actual `iframe` code will be:
+
+```
+<iframe title="Ice Cubes in Lemonade Activity 1" name="frame" frameBorder="0" src="/static/Ice-cubes-in-lemonade/te/Activity1/index.html" style="position: absolute; left: 0; top: 0; width: 100%; height:100vh;" allowfullscreen></iframe>
+```
 
 # Accessing Tools Directly
 For some `gstudio` lessons, they reference the tools directly instead of asking the students to navigate to the `Tools` page and selecting a tool. Depending on if the tool has been localized or not, the URL can be calculated from the base unplatform URL. For example, `open-story-tool` is not localized, so its URL will be:
