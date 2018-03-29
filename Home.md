@@ -12,7 +12,8 @@ You can find more detailed instructions on how to build `unplatform` for those c
 # Wiki Content
 1. [Repository structure](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Repository-structure).
 2. [Developing / testing locally](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Developing-and--testing-locally).
-3. [Bundling and what is included](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Bundling-unplatform).
+3. [Bundling / Build Options](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Bundling-unplatform).
+   - [Basic Bundle](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Creating-a-Basic-Bundle).
 4. [Field installation and data files](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Field-installation-and-data-files).
 5. [Verifying the bundle](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Verifying-the-Bundle).
 6. [Interactive tools](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Interactive-Tools).
