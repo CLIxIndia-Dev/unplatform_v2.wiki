@@ -7,7 +7,9 @@ There are several ways in which you could use `unplatform` (in online or offline
 * Interactive OER tools.
 * Assessments for 11 question types.
 
-You can find more detailed instructions on how to build `unplatform` for those configurations in this [wiki page](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Bundling-unplatform). Note that the CLIx project uses all three features. A demo of the system can be found at https://unplatform.mit.edu.
+You can find more detailed instructions on how to build `unplatform` for those configurations in this [wiki page](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Bundling-unplatform). Note that the CLIx project uses all three features.
+
+A demo of the system can be found at https://unplatform.mit.edu.
 
 # Wiki Content
 1. [Repository structure](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Repository-structure).
