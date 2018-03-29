@@ -12,7 +12,7 @@ You can find more detailed instructions on how to build `unplatform` for those c
 A demo of the system can be found at https://unplatform.mit.edu.
 
 # Getting Started
-First, you should get a better understanding about what unplatform is and its components, to figure out if this project will work for you. Read up on its [software components](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Software-Components) and [usage options](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Bundling-unplatform).
+First, you should get a better understanding about what unplatform is and its components, to figure out if this project will work for you. Read up on its [software components](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Software-Components) and [usage options](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Bundling-unplatform). You can then create a distributable format that works for your project.
 
 If you're a developer, you can learn more about how the [repository is structured](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Repository-structure) and how you can [build / bundle the code](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Bundling-unplatform).
 
