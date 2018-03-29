@@ -10,12 +10,12 @@ The first step to building your own, customized unplatform distribution is to ru
 After running the build script, you may want to customize the `unplatform` for final distribution. This could mean adding ePubs, adding new interactive tools, or even removing some features. The following diagrams provide some examples of the steps you could take to customize and create a final, distributable build.
 
 ## CLIx Build
-The CLIx build includes ePubs, assessments, and interactive tools -- it includes all of the features of unplatform. The build process is described in this diagram.
+The CLIx build includes ePubs, assessments, and interactive tools -- it includes all of the features of unplatform. The build process is described in this diagram. Details on how to add in ePubs are included in [this wiki section](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Field-installation-and-data-files#modules). Details on how to format and add assessment data are included in [this wiki section](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Field-installation-and-data-files#qbank-data-webapps-data).
 
 ![Flowchart showing the steps to include ePubs, assessments, and interactive tools](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/unplatform_v2/imgs/build-process/build-all.png)
 
 ## ePub Content Only
-If you wish to distribute only ePub content in unplatform, then you can remove the bundled interactive tools.
+If you wish to distribute only ePub content in unplatform, then you can remove the bundled interactive tools. Details on how to add in ePubs are included in [this wiki section](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Field-installation-and-data-files#modules).
 
 ![Flowchart showing the steps to use unplatform only for ePub distribution](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/unplatform_v2/imgs/build-process/build-epubs.png)
 
