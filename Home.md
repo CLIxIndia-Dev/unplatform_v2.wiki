@@ -11,14 +11,21 @@ You can find more detailed instructions on how to build `unplatform` for those c
 
 A demo of the system can be found at https://unplatform.mit.edu.
 
+# Getting Started
+First, you should get a better understanding about what unplatform is and its components, to figure out if this project will work for you. Read up on its [software components](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Software-Components) and [usage options](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Bundling-unplatform).
+
+If you're a developer, you can learn more about how the [repository is structured](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Repository-structure) and how you can [build / bundle the code](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Bundling-unplatform).
+
 # Wiki Content
-1. [Repository structure](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Repository-structure).
-2. [Software components](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Software-Components).
-3. [Developing / testing locally](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Developing-and--testing-locally).
-4. [Bundling / Build Options](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Bundling-unplatform).
-   - [Basic Bundle](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Creating-a-Basic-Bundle).
-   - [Final Distributable](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Creating-a-Final-Distributable).
-5. [Field installation and data files](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Field-installation-and-data-files).
-6. [Verifying the basic bundle](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Verifying-the-Bundle).
-7. [Interactive tools](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Interactive-Tools).
-8. [Managing SSL certificates](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/SSL-Certificates).
+1. High level project overview
+   - [Components](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Software-Components).
+   - [Interactive tools](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Interactive-Tools).
+2. For developers
+   - [Repository structure](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Repository-structure).
+   - [Developing / testing locally](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Developing-and--testing-locally).
+   - [Bundling / Build Options](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Bundling-unplatform).
+     - [Basic Bundle](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Creating-a-Basic-Bundle).
+     - [Final Distributable](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Creating-a-Final-Distributable).
+   - [Field installation and data files](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Field-installation-and-data-files).
+   - [Verifying the basic bundle](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Verifying-the-Bundle).
+   - [Managing SSL certificates](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/SSL-Certificates).
