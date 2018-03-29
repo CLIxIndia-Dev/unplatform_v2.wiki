@@ -4,11 +4,23 @@ Unplatform can be flexibly used with several different features, depending on ho
 * Interactive Tool distribution.
 * Assessment engine.
 
-A basic build script is provided that automates the collection and compilation of software for the above features. More detailed information about running this script and the technical requirements can be found on [this other wiki page](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Creating-a-Basic-Bundle).
+The first step to building your own, customized unplatform distribution is to run the basic build script. This script that automates the collection and compilation of software for the above features. More detailed information about running this script and the technical requirements can be found on [this other wiki page](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Creating-a-Basic-Bundle).
 
 # How to Customize the Build
 After running the build script, you may want to customize the `unplatform` for final distribution. This could mean adding ePubs, adding new interactive tools, or even removing some features. The following diagrams provide some examples of the steps you could take to customize and create a final, distributable build.
 
+## CLIx Build
+The CLIx build includes ePubs, assessments, and interactive tools -- it includes all of the features of unplatform. The build process is described in this diagram.
 
+![Flowchart showing the steps to include ePubs, assessments, and interactive tools](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/unplatform_v2/imgs/build-process/build-all.png)
 
+## ePub Content Only
+If you wish to distribute only ePub content in unplatform, then you can remove the bundled interactive tools.
+
+![Flowchart showing the steps to use unplatform only for ePub distribution](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/unplatform_v2/imgs/build-process/build-epubs.png)
+
+## Interactive Tools Only
+If you wish to distribute only interactive tools with unplatform, then you can just use the basic bundle. Optionally, you can remove the assessment components if you want to reduce the size of the final distribution.
+
+![Flowchart showing the steps to use unplatform only for interactive tool distribution](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/unplatform_v2/imgs/build-process/build-tools.png)
 
