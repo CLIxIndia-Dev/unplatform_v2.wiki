@@ -32,4 +32,4 @@ If you're a developer, you can learn more about how the [repository is structure
    - [Verifying the basic bundle](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Verifying-the-Bundle).
    - [Managing SSL certificates](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/SSL-Certificates).
    - [Working with WSGI and production web servers](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Configuring-with-WSGI-web-server).
-   - [Importing StarLogoNova models](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Creating-Locked-StarLogoNova-Models).
+   - [Importing StarLogoNova models](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Importing-Locked-StarLogoNova-Models).
