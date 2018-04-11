@@ -34,10 +34,10 @@ If you would like to get direct links to the three locked models, you can includ
 ![Finder window showing where to create the new directory and index.html file](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/unplatform_v2/imgs/star-logo-nova/locked-model-tool-path.png)
 
 3. Now get the ID of the locked model. You can find this by opening up the model in the `StarLogoNova` editor directly (not via the `Tools` button), and parsing the URL.
-  * Navigate to `/editor` of your unplatform installation, like https://unplatform.mit.edu/editor.
-  * Select the locked model from the pop-up window.
-  * When the locked model opens, the URL should look like: `https://localhost:8888/editor?id=assessment.AssessmentTaken%3A5ace2054828a12b3a763780f%40ODL.MIT.EDU`
-  * The string `assessment.AssessmentTaken%3A5ace2054828a12b3a763780f%40ODL.MIT.EDU` is the model's ID and will be used in the next step.
+   * Navigate to `/editor` of your unplatform installation, like https://unplatform.mit.edu/editor.
+   * Select the locked model from the pop-up window.
+   * When the locked model opens, the URL should look like: `https://localhost:8888/editor?id=assessment.AssessmentTaken%3A5ace2054828a12b3a763780f%40ODL.MIT.EDU`
+   * The string `assessment.AssessmentTaken%3A5ace2054828a12b3a763780f%40ODL.MIT.EDU` is the model's ID and will be used in the next step.
 
 4. Edit `index.html` to include an `iframe` code. In the `src` attribute, make sure to use the ID string from step 3:
 
