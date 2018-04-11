@@ -6,7 +6,7 @@ There are three curriculum models for StarLogoNova that are to be used by studen
 
 In early versions of unplatform, they were included as "frozen" StarLogoNova static pages -- this allowed students to play with the models, but not save any changes.
 
-With unplatform version `2.3.0` now incorporating StarLogoNova Lite, students can remix and save their changes to any projects, or even create their own projects from scratch.
+With unplatform version `2.3.0` and higher now incorporating StarLogoNova Lite, students can remix and save their changes to any projects, or even create their own projects from scratch.
 
 This page describes how to migrate the three locked models from the static pages into the new unplatform data store.
 
@@ -19,7 +19,7 @@ We provide a form in unplatform to let you import an existing StarLogoNova model
 
 ![Form to create a locked model](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/unplatform_v2/imgs/star-logo-nova/locked-model-form.png)
 
-You can extract the actual project data from one of the frozen models, from the `index.html` file, with the following steps:
+You can extract the actual project data from one of the frozen models, from the `index.html` file, with the following steps. The three created for CLIx have already been converted and are available in the [MIT SEI repository](https://github.com/mitsei/StarLogoNova/tree/master/raw_models) if you have access to them. For these three models, you can skip to step #6.
 
 1. Open up `index.html` in a text editor.
 2. Find the `project` variable. It will look something like:
