@@ -1,12 +1,12 @@
-There are three curriculum models for StarLogoNova that are to be used by students, but not modified -- students are expected to create their own "remixes" and play with those. These are "locked" models, and they are:
+There are three CLIx curriculum models for StarLogoNova that are to be used by students, but not modified -- students are expected to create their own "remixes" and play with those. These are "locked" models, and they are:
 
 * Anemia 1
 * Anemia 2
 * Fish Algae
 
-In early versions of unplatform, they were included as "frozen" StarLogoNova static pages -- this allowed students to play with the models, but not save any changes.
+In early versions of unplatform for CLIx, these three models were included as "frozen" StarLogoNova static pages -- this allowed students to play with the models, but not save any changes.
 
-With unplatform version `2.3.0` and higher now incorporating StarLogoNova Lite, students can remix and save their changes to any projects, or even create their own projects from scratch.
+With unplatform version `2.3.0` and higher incorporating StarLogoNova Lite, students can remix and save their changes to any projects, or even create their own projects from scratch.
 
 This page describes how to migrate the three locked models from the static pages into the new unplatform data store.
 
@@ -15,11 +15,11 @@ We provide a form in unplatform to let you import an existing StarLogoNova model
 
 * Title -- what you want to call the project. This will show up in the list of projects.
 * Description -- a text description that you can see once the project is open.
-* Project string -- the saved state of the project.
+* Project String -- the saved state of the project.
 
 ![Form to create a locked model](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/unplatform_v2/imgs/star-logo-nova/locked-model-form.png)
 
-You can extract the actual project data from one of the frozen models, from the `index.html` file, with the following steps. The three created for CLIx have already been converted and are available in the [MIT SEI repository](https://github.com/mitsei/StarLogoNova/tree/master/raw_models) if you have access to them. For these three models, you can skip to step #6.
+You can extract the actual project data from one of the frozen models, from the `index.html` file, with the following steps. The three created for CLIx have already been converted and are available in the [MIT SEI repository](https://github.com/mitsei/StarLogoNova/tree/master/raw_models) if you have access to that repository. For these three models, you can skip to step #6.
 
 1. Open up `index.html` in a text editor.
 2. Find the `project` variable. It will look something like:
@@ -40,7 +40,7 @@ You can extract the actual project data from one of the frozen models, from the 
      * Find: `slnova_static_files`.
      * Replace with: `/static/sln_editor`.
 5. Be patient with your editor. These are long strings and doing the find / replace may take some time.
-6. Copy / paste the resulting string into the `Project string` field of the form.
+6. Copy / paste the resulting string into the `Project String` field of the form.
 7. Click the `Create` button.
 8. Wait -- be patient. It takes some time to save the project to the data store.
 9. Once saved, you will be redirected back to the unplatform splash screen. If you navigate to `Tools` -> `StarLogoNova`, your new locked model should appear in the projects list.
