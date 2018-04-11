@@ -41,7 +41,7 @@ You can extract the actual project data from one of the frozen models, from the 
      * Replace with: `/static/sln_editor`.
 5. Be patient with your editor. These are long strings and doing the find / replace may take some time.
 6. Copy / paste the resulting string into the `Project String` field of the form.
-7. Fill out the `Title` and `Description` fields of the form.
+7. Fill out the `Project Title` and `Project Description` fields of the form.
 8. Click the `Create` button.
 9. Wait -- be patient. It takes several seconds to save the project to the data store.
 10. Once saved, you will be redirected back to the unplatform splash screen. If you navigate to `Tools` -> `StarLogoNova`, your new locked model should appear in the projects list.
