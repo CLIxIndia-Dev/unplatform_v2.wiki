@@ -45,7 +45,7 @@ You can extract the actual project data from one of the frozen models, from the 
 8. Wait -- be patient. It takes some time to save the project to the data store.
 9. Once saved, you will be redirected back to the unplatform splash screen. If you navigate to `Tools` -> `StarLogoNova`, your new locked model should appear in the projects list.
 
-**NOTE:** There currently is no easy way for developers to delete any StarLogoNova models (locked or unlocked). So use the above with caution. The simplest way to remove any created StarLogoNova models is to reset your qbank data store to a "clean" version from the authoring tool.
+**NOTE:** There currently is no easy way for developers to delete any StarLogoNova models (locked or unlocked). So use the above with caution. The simplest way to remove all created StarLogoNova models is to reset your qbank data store to a "clean" version from the authoring tool.
 
 # Adding Locked Models to the Tools page
 The current version of unplatform includes a generic `StarLogoNova` selector in the `Tools` page.
