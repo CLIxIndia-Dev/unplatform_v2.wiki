@@ -6,13 +6,44 @@ There are three curriculum models for StarLogoNova that are to be used by studen
 
 In early versions of unplatform, they were included as "frozen" StarLogoNova static pages -- this allowed students to play with the models, but not save any changes.
 
-With version `2.3.0` now incorporating StarLogoNova Lite, students can remix and save their changes to any projects, or even create their own projects from scratch.
+With unplatform version `2.3.0` now incorporating StarLogoNova Lite, students can remix and save their changes to any projects, or even create their own projects from scratch.
 
 This page describes how to migrate the three locked models from the static pages into the new unplatform data store.
 
 # Importing Locked Models
+We provide a form in unplatform to let you import an existing StarLogoNova model: `/sln-create-template`. You can open that up directly on your instance, like https://unplatform.example.com/sln-create-template. To populate this form, you need three pieces of data:
 
+* Title -- what you want to call the project. This will show up in the list of projects.
+* Description -- a text description that you can see once the project is open.
+* Project string -- the saved state of the project.
 
+![Form to create a locked model](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/unplatform_v2/imgs/star-logo-nova/locked-model-form.png)
+
+You can extract the actual project data from one of the frozen models, from the `index.html` file, with the following steps:
+
+1. Open up `index.html` in a text editor.
+2. Find the `project` variable. It will look something like:
+
+```
+    // ********************************************************
+    // OVERWRITE THIS WITH THE CONTENTS OF THE PROJECT TO LOAD
+    var project = {"version":"beta2.4", "otherInfo":{},"widgets":[{"y_position":"122","widgetType":"WebLand.Widgets::ToggleButtonWidget","x_position":"917","saveInfo":{"name":"forever","properties":{"label":"forever"}}},{"y_position":"13","widgetType":"WebLand.Widgets::ButtonWidget","x_position":"4","saveInfo":{"name":"Setup%20Small%20Population","properties":{"label":"Setup%20Small%20Population"}}},{"y_position":"113","widgetType":"WebLand.Widgets::DataBoxWidget","x_position":"871","saveInfo":
+...
+...
+{"label":"black","value":"0x000000"},{"label":"blue","value":"0x0000FF"},{"label":"brown","value":"0xA07050"},{"label":"cyan","value":"0x00FFFF"},{"label":"gray","value":"0x8E8E8E"},{"label":"green","value":"0x51C500"},{"label":"lime","value":"0x00FF00"},{"label":"magenta","value":"0xFF00FF"},{"label":"orange","value":"0xFF5500"},{"label":"pink","value":"0xFF007F"},{"label":"purple","value":"0x7F00FF"},{"label":"red","value":"0xFF0000"},{"label":"sky%20blue","value":"0x007FFF"},{"label":"turquoise","value":"0x00FFC6"},{"label":"white","value":"0xFFFFFF"},{"label":"yellow","value":"0xFFFF00"},{"label":"lime%20green","value":"0x80FF00"}],"value":"0xFFFF00"}],"connections":[],"color":"#99CCFF","returnType":"string"}, "connectedblocks":[]}]}],"sounds":{}};
+    //********************************************************
+```
+
+3. Copy the entire contents of `project` to a new document (from `{"version"` all the way until `"sounds":{}}`).
+4. Fix the static object paths to match the unplatform deployment paths.
+   * Do a global find / replace inside of the project string document.
+     * Find: `slnova_static_files`.
+     * Replace with: `/static/sln_editor`.
+5. Be patient with your editor. These are long strings and doing the find / replace may take some time.
+6. Copy / paste the resulting string into the `Project string` field of the form.
+7. Click the `Create` button.
+8. Wait -- be patient. It takes some time to save the project to the data store.
+9. Once saved, you will be redirected back to the unplatform splash screen. If you navigate to `Tools` -> `StarLogoNova`, your new locked model should appear in the projects list.
 
 # Adding Locked Models to the Tools page
 The current version of unplatform includes a generic `StarLogoNova` selector in the `Tools` page.
@@ -34,9 +65,9 @@ If you would like to get direct links to the three locked models, you can includ
 ![Finder window showing where to create the new directory and index.html file](https://raw.githubusercontent.com/wiki/CLIxIndia-Dev/unplatform_v2/imgs/star-logo-nova/locked-model-tool-path.png)
 
 3. Now get the ID of the locked model. You can find this by opening up the model in the `StarLogoNova` editor directly (not via the `Tools` button), and parsing the URL.
-   * Navigate to `/editor` of your unplatform installation, like https://unplatform.mit.edu/editor.
+   * Navigate to `/editor` of your unplatform installation, like https://unplatform.example.com/editor.
    * Select the locked model from the pop-up window.
-   * When the locked model opens, the URL should look like: `https://localhost:8888/editor?id=assessment.AssessmentTaken%3A5ace2054828a12b3a763780f%40ODL.MIT.EDU`
+   * When the locked model opens, the URL should look like: `https://unplatform.example.com/editor?id=assessment.AssessmentTaken%3A5ace2054828a12b3a763780f%40ODL.MIT.EDU`
    * The string `assessment.AssessmentTaken%3A5ace2054828a12b3a763780f%40ODL.MIT.EDU` is the model's ID and will be used in the next step.
 
 4. Edit `index.html` to include an `iframe` code. In the `src` attribute, make sure to use the ID string from step 3:
