@@ -6,6 +6,8 @@ Unplatform can be flexibly used with several different features, depending on ho
 
 The first step to building your own, customized unplatform distribution is to run the basic build script. This script automates the collection and compilation of software for the above features. More detailed information about running this script and the technical requirements can be found on [this page about the basic bundle](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Creating-a-Basic-Bundle).
 
+**NOTE** bundling the [Open Story Tool](https://github.com/CLIxIndia-Dev/open-story-tool) may include some manual steps, if you are including an exported ePub with existing gallery and project (`csst`) files. The information on how to move these activities is detailed on [this wiki page](https://github.com/CLIxIndia-Dev/unplatform_v2/wiki/Bundling-Open-Story-Tool).
+
 # How to Customize the Build
 After running the build script, you may want to customize the `unplatform` for final distribution. This could mean adding ePubs, adding new interactive tools, or even removing some features. The following diagrams provide some examples of the steps you could take to customize and create a final, distributable build.
 
